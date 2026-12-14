@@ -289,14 +289,16 @@ import {initializeApp} from 'https://www.gstatic.com/firebasejs/13.2.0/firebase-
 import {getAuth,GoogleAuthProvider,signInWithPopup,signInWithRedirect,getRedirectResult,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/13.2.0/firebase-auth.js';
 import {initializeFirestore,getFirestore,persistentLocalCache,persistentMultipleTabManager,collection,doc,setDoc,updateDoc,deleteDoc,writeBatch,onSnapshot} from 'https://www.gstatic.com/firebasejs/13.2.0/firebase-firestore.js';
 
-/* const firebaseConfig = {
+/* ▼▼▼ Firebase 웹 앱 설정 ▼▼▼ */
+const firebaseConfig = {
   apiKey: "AIzaSyD3sty_PrgWJplJtuqmhFavkHX7QOVUELE",
   authDomain: "progress-check-e2e60.firebaseapp.com",
   projectId: "progress-check-e2e60",
   storageBucket: "progress-check-e2e60.firebasestorage.app",
   messagingSenderId: "660129369163",
   appId: "1:660129369163:web:a9befb39a7fb74a253d1ce"
-}; */
+};
+/* ▲▲▲ 여기까지 ▲▲▲ */
 const BOARD = 'main'; // 진도표를 여러 개 따로 쓰고 싶을 때만 이름을 바꾸세요
 
 (()=>{
